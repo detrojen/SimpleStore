@@ -1,0 +1,17 @@
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\bin\Debug\net8.0\SimpleStore.Services.deps.json
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\bin\Debug\net8.0\SimpleStore.Services.dll
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\bin\Debug\net8.0\SimpleStore.Services.pdb
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\bin\Debug\net8.0\SimpleStore.Repositories.dll
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\bin\Debug\net8.0\SimpleStore.Repositories.pdb
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\SimpleStore.Services.csproj.AssemblyReference.cache
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\SimpleStore.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\SimpleStore.Services.AssemblyInfoInputs.cache
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\SimpleStore.Services.AssemblyInfo.cs
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\SimpleStore.Services.csproj.CoreCompileInputs.cache
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\SimpleSt.0994558D.Up2Date
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\SimpleStore.Services.dll
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\refint\SimpleStore.Services.dll
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\SimpleStore.Services.pdb
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\ref\SimpleStore.Services.dll
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\bin\Debug\net8.0\SimpleStore.Entities.dll
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\bin\Debug\net8.0\SimpleStore.Entities.pdb

@@ -1,0 +1,14 @@
+@using SimpleStore.Entities
+@model Product
+<div class="card col-3 py-2">
+    <h1>@Model.name</h1>
+    <p>price = @Model.price</p>
+    <p>stock = @Model.stock</p>
+    <p>category = @Model.category</p>
+    <div class="flex gap-2">
+        
+        <a href=@Url.Action("AddEditForm", "Product", new { id = Model.productId }) class="btn btn-primary">Edit</a>
+        <a onclick="return confirm('confirm! do you want to delete this?')" href=@Url.Action("DeleteProduct", "Product", new { id = Model.productId })  class="btn btn-danger">Delete</a>
+    </div>
+</div>
+<script src="/vendor/jquery/jquery.min.js"></script>

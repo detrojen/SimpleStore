@@ -1,0 +1,16 @@
+﻿@using SimpleStore.Entities
+@{
+    ViewData["Title"] = "Home Page";
+}
+@model List<Product>
+
+<div class="text-center">
+    <h1 class="display-4">Product page</h1>
+    
+    <div class="row gap-2">
+    @foreach(Product product in Model)
+    {
+        @Html.Partial("_ProductCard",product);
+    }
+    </div>
+</div>

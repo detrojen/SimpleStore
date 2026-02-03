@@ -1,0 +1,41 @@
+@using SimpleStore.Entities
+@model Product
+<div class="card mx-auto w-auto flex justify-center p-5">
+    
+    <form method="POST" asp-action="HandleAddEdit" asp-controller="Product">
+        @Html.Hidden("productId",Model.productId)
+        <div class="form-row">
+            <div class="form-group col-md-6">
+                <label for="inputEmail4">Product Name</label>
+                @Html.TextBoxFor(m=>m.name, new { @class = "form-control" })
+                @Html.ValidationMessageFor(model => model.name,"", new { @class = "text-danger" })
+            </div>
+            <div class="form-group col-md-6">
+                <label for="inputPassword4">Stock</label>
+                @Html.TextBoxFor(m=>m.stock, new { @class = "form-control", @type="number" })
+                @Html.ValidationMessageFor(model => model.stock,"", new { @class = "text-danger" })
+
+            </div>
+        </div>
+        <div class="form-group col-md-4">
+            <label for="inputState">Category</label>
+            <select id="inputState" asp-for="category"class="form-control">
+                <option value="" selected disabled>Choose...</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Fashion">Fashion</option>
+                <option value="Watch">Watch</option>
+                <option value="Toys">Toys</option>
+            </select>
+                @Html.ValidationMessageFor(model => model.category,"", new { @class = "text-danger" })
+
+        </div>
+        <div class="form-group col-md-6">
+            <label for="inputPassword4">Price</label>
+            @Html.TextBoxFor(m=>m.price, new { @class = "form-control", @type="number" })
+                @Html.ValidationMessageFor(model => model.price,"", new { @class = "text-danger" })
+
+        </div>
+
+        <button type="submit" class="btn btn-primary my-2">Submit</button>
+    </form>
+</div>
