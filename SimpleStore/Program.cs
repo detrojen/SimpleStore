@@ -29,7 +29,7 @@ if (!app.Environment.IsDevelopment())
     app.UseHsts();
 }
 
-app.UseMiddleware<AppExceptionHandler>();
+// app.UseMiddleware<AppExceptionHandler>();
 app.UseHttpsRedirection();
 app.UseStaticFiles();
 app.UseMiddleware<LoggerMiddleware>();

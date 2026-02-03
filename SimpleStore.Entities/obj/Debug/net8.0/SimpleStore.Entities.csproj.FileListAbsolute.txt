@@ -12,3 +12,4 @@ C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Entities\obj\
 C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Entities\obj\Debug\net8.0\SimpleStore.Entities.csproj.AssemblyReference.cache
 C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Entities\bin\Debug\net8.0\SimpleStore.Entities.runtimeconfig.json
 C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Entities\obj\Debug\net8.0\SimpleStore.Entities.genruntimeconfig.cache
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Entities\obj\Debug\net8.0\SimpleStore.Entities.sourcelink.json

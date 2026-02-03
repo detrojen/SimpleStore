@@ -15,3 +15,4 @@ C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\
 C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\ref\SimpleStore.Services.dll
 C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\bin\Debug\net8.0\SimpleStore.Entities.dll
 C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\bin\Debug\net8.0\SimpleStore.Entities.pdb
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Services\obj\Debug\net8.0\SimpleStore.Services.sourcelink.json

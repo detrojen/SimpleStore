@@ -13,3 +13,4 @@ C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Repositories\
 C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Repositories\bin\Debug\net8.0\SimpleStore.Entities.dll
 C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Repositories\bin\Debug\net8.0\SimpleStore.Entities.pdb
 C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Repositories\obj\Debug\net8.0\SimpleSt.5CA13E6C.Up2Date
+C:\Users\detrojen\Desktop\Assignments\Dotnet session 1\SimpleStore.Repositories\obj\Debug\net8.0\SimpleStore.Repositories.sourcelink.json
