@@ -1,5 +1,5 @@
 using System.Diagnostics;
-using System.Threading.Tasks;
+using SimpleStore.Filters;
 using Microsoft.AspNetCore.Mvc;
 using SimpleStore.Entities;
 using SimpleStore.Models;
@@ -26,6 +26,7 @@ public class ProductController : Controller
     }
 
     [HttpGet]
+    [CustomExceptionFilter]
     public ViewResult AddEditForm([FromRoute]int? id)
     {
         Product product = new Product();

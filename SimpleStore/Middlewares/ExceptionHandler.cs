@@ -29,6 +29,7 @@ public class AppExceptionHandler(ILogger<AppExceptionHandler> logger) : IExcepti
         logger.LogError(exception, "{ErrorTitle}", details.Title);
 
         await context.Response.WriteAsJsonAsync(details, cancellationToken);
+        
 
         return true;
     }

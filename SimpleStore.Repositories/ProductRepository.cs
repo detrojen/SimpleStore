@@ -3,6 +3,7 @@ using System.Data;
 using System.Runtime.CompilerServices;
 using Microsoft.Data.SqlClient;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Protocols.Configuration;
 using SimpleStore.Entities;
 using SimpleStore.Entities.Contexts;
 using SimpleStore.Repositories.Interface;
@@ -12,6 +13,7 @@ namespace SimpleStore.Repositories;
 public class ProductRepository : IProductRepository
 {
     private AppDbContext _dbContext;
+    
 
     public ProductRepository(AppDbContext dbContext)
     {
